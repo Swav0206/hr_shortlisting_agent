@@ -1,0 +1,45 @@
+Job Title: Senior Python Backend Engineer
+
+Company: FinovaTech Solutions
+Location: Bangalore / Remote
+Experience Required: 5+ years
+
+About the Role:
+We are looking for a Senior Python Backend Engineer to join our core platform team. You will design, build, and scale the APIs powering our fintech SaaS platform serving 500,000+ users.
+
+Required Skills:
+- Python (5+ years, expert level)
+- Django or FastAPI
+- PostgreSQL and Redis
+- REST API design
+- Docker and Kubernetes
+- AWS (EC2, S3, RDS, Lambda)
+- CI/CD pipelines (GitHub Actions or Jenkins)
+- System design and architecture
+
+Preferred Skills:
+- Celery for task queues
+- GraphQL
+- Kafka or RabbitMQ
+- Terraform
+
+Experience:
+- Minimum 5 years of professional backend engineering experience
+- At least 2 years in a fintech, banking, or payments domain
+- Experience designing high-availability systems (99.9%+ uptime)
+
+Education:
+- B.Tech / B.E. in Computer Science or related field (required)
+- M.Tech or MBA is a plus
+
+Certifications (preferred):
+- AWS Certified Solutions Architect
+- AWS Certified Developer
+
+Responsibilities:
+- Design and implement scalable RESTful APIs
+- Lead code reviews and mentor junior engineers
+- Collaborate with product and frontend teams
+- Own end-to-end delivery of backend features
+
+Seniority: Senior
